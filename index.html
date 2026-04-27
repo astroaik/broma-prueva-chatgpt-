@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Cuenta atrás</title>
+  <style>
+    body {
+      background: black;
+      color: red;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 20%;
+    }
+    #count {
+      font-size: 80px;
+    }
+  </style>
+</head>
+<body>
+
+<h1>⚠️ Sistema comprometido ⚠️</h1>
+<p>Iniciando autodestrucción en...</p>
+<div id="count">10</div>
+
+<script>
+let count = 10;
+let counter = document.getElementById("count");
+
+let interval = setInterval(() => {
+  count--;
+  counter.textContent = count;
+
+  if (count <= 0) {
+    clearInterval(interval);
+    document.body.innerHTML = "<h1 style='color:white;'>💥 BOOM 💥</h1>";
+  }
+}, 1000);
+</script>
+
+</body>
+</html>
